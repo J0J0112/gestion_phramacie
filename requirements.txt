@@ -1,0 +1,2 @@
+# Aucune dependance externe requise.
+# Tkinter et sqlite3 sont inclus avec Python.
